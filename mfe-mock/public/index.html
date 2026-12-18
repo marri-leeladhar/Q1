@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>MockShop</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header><strong>MockShop</strong>
+  <a href="/cart.html" data-testid="cart-link">Cart <span id="badge" data-testid="cart-badge" data-sync="synced">0</span></a></header>
+<main>
+  <div id="promo-slot"></div>
+  <p id="status" role="status" aria-live="polite" data-testid="status"></p>
+  <section id="product-list" aria-label="Product list" aria-busy="true" data-testid="product-list">
+    <div class="card skeleton" data-testid="skeleton"></div><div class="card skeleton" data-testid="skeleton"></div>
+    <div class="card skeleton" data-testid="skeleton"></div><div class="card skeleton" data-testid="skeleton"></div>
+    <div class="card skeleton" data-testid="skeleton"></div>
+  </section>
+</main>
+<script src="/shared.js"></script><script src="/catalog.js"></script>
+</body></html>

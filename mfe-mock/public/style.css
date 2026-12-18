@@ -1,0 +1,14 @@
+body{font-family:system-ui,sans-serif;margin:0;background:#fafafa;color:#222}
+header{display:flex;justify-content:space-between;padding:12px 24px;background:#fff;border-bottom:1px solid #ddd}
+main{max-width:900px;margin:16px auto;padding:0 16px}
+#product-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;align-items:start}
+.card{background:#fff;border:1px solid #ddd;border-radius:8px;padding:12px}
+.skeleton{height:110px;background:linear-gradient(90deg,#eee 25%,#f7f7f7 50%,#eee 75%);background-size:200% 100%;animation:sh 1.2s infinite}
+@keyframes sh{to{background-position:-200% 0}}
+button{padding:6px 12px;margin-right:6px;cursor:pointer}
+.size-btn[aria-pressed="true"]{background:#222;color:#fff}
+.promo{background:#fff3cd;padding:12px;margin-bottom:12px;border-radius:6px}
+.line{display:flex;gap:12px;align-items:center;background:#fff;padding:10px;margin-bottom:8px;border:1px solid #ddd}
+#badge{background:#222;color:#fff;border-radius:10px;padding:2px 8px}
+#badge[data-sync="stale"]{background:#c77}
+[role=alert]{background:#fdecea;color:#b71c1c;padding:16px;border-radius:6px}

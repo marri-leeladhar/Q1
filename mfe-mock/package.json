@@ -1,0 +1,13 @@
+{
+  "name": "mfe-mock",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node server.js",
+    "test": "playwright test",
+    "baseline": "playwright test visual --update-snapshots=missing",
+    "all": "npm run baseline && npm test",
+    "report": "playwright show-report"
+  },
+  "dependencies": { "express": "^4.19.2" },
+  "devDependencies": { "@playwright/test": "^1.49.0" }
+}
